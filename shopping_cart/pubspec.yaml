@@ -1,0 +1,33 @@
+name: shopping_cart
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: lib/assets/fonts/Inter_18pt-Bold.ttf
+          weight: 700
+        - asset: lib/assets/fonts/Inter_18pt-Medium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/Inter_18pt-Regular.ttf
+          weight: 400

@@ -1,6 +1,13 @@
-# 🛒 Experiment Shopping Cart
+**Nama**: Nayla Camelia Indraswari
+
+**NIM**: 2409116009
+
+**Kelas**: Sistem informasi'A 2024
 
 ---
+
+# 🛒 Experiment Shopping Cart
+
 
 ### 👥 1. Add to Cart from Product List  
 <img width="616" height="960" alt="image" src="https://github.com/user-attachments/assets/1e0f08ea-57f4-49ea-ab3f-8a24bba21d71" />
@@ -33,101 +40,49 @@ Halaman Cart menampilkan seluruh produk yang telah ditambahkan ke keranjang.
 **Fitur yang Berjalan:**
 - Tombol **+** untuk menambah quantity
 - Tombol **-** untuk mengurangi quantity
+- Tombol "Trash" untuk menghapus produk dari keranjang.
 - Subtotal item berubah otomatis
 - Total harga keseluruhan ikut ter-update secara real-time
 
 Jika cart kosong, maka akan muncul pesan:  
-**"Keranjang masih kosong."**
+**"Your Cart is Empty."**
 
 ---
 
-### 👥 4. Remove Items from Cart  
-**Penjelasan Output:**  
-Pengguna dapat menghapus produk dari keranjang.
+### 👥 6. Search Product 
 
-**Hasil yang Terlihat:**
-- Item langsung hilang dari daftar cart
-- Total harga otomatis diperbarui
-- Badge jumlah item berkurang
+<img width="611" height="956" alt="image" src="https://github.com/user-attachments/assets/dcec08ca-4c76-4ee6-baa7-f7674dd60891" />
 
----
-
-### 👥 5. Display Total Price Correctly  
-**Penjelasan Output:**  
-Total harga seluruh belanja ditampilkan di bagian bawah halaman Cart.
-
-**Perhitungan Total:**
-- Menjumlahkan seluruh subtotal item
-- Update otomatis ketika quantity berubah
-- Tetap akurat setelah item ditambahkan atau dihapus
-
----
-
-### 👥 5. Checkout Page
-<img width="606" height="928" alt="image" src="https://github.com/user-attachments/assets/30ffc3f3-ae81-462c-af94-90fed0ffa590" />
-
-
-# 🎁 BONUS FEATURES (+30 Points)
-
----
-
-### 👥 6. Search / Filter Produk (+10)  
-**Penjelasan Output:**  
-Pengguna dapat mencari produk berdasarkan nama melalui kolom pencarian.
+Pengguna dapat mencari produk berdasarkan nama melalui search bar.
 
 **Hasil Implementasi:**
 - Produk difilter secara real-time saat mengetik
 - Hanya produk yang sesuai kata kunci yang ditampilkan
-- Tidak mempengaruhi data cart
 
 ---
 
-### 👥 7. Filter Berdasarkan Kategori (+10)  
-**Penjelasan Output:**  
-Pengguna dapat memilih kategori produk menggunakan filter kategori.
+### 👥 7. Filter Berdasarkan Kategori
+
+<img width="615" height="950" alt="image" src="https://github.com/user-attachments/assets/e1d4174e-51dd-4ed6-bcb4-317320621ad4" />
+
+Pengguna dapat memilih kategori produk menggunakan filter kategori (Cake, Cupcake, Croissant dan Toast).
 
 **Hasil Implementasi:**
 - Produk yang tampil sesuai kategori yang dipilih
 - Kategori **"All"** menampilkan semua produk
-- Filtering berjalan tanpa reload halaman
 
 ---
 
-### 👥 8. Checkout Page (+10)  
-**Penjelasan Output:**  
+### 👥 8. Checkout Page 
+<img width="608" height="960" alt="image" src="https://github.com/user-attachments/assets/c7dea145-d767-468b-adc9-df6b162ad72c" />
+ 
 Tersedia halaman Checkout untuk menyelesaikan proses pembelian.
 
 **Fitur yang Ditampilkan:**
 - Ringkasan pesanan (Order Summary)
 - Daftar item yang dibeli
 - Total harga
-- Form input data pengguna (nama, alamat, dll)
+- Form input data pengguna (nama)
 
 Halaman ini mensimulasikan proses akhir transaksi sebelum pesanan dikonfirmasi.
 
----
-
-# 📌 Ringkasan Implementasi
-
-Aplikasi ini berhasil mengimplementasikan:
-
-- **Global State Management menggunakan Provider**
-- **Reactive UI dengan notifyListeners()**
-- **Perhitungan total harga dinamis**
-- **Pengelolaan quantity produk**
-- **Filtering & Searching data**
-- **Navigasi antar halaman**
-- **Form input sederhana untuk checkout**
-
----
-
-# 🏁 Kesimpulan
-
-Project ini menunjukkan bagaimana membangun sistem Shopping Cart yang:
-
-- Terstruktur dengan baik
-- Mudah dikembangkan
-- Menggunakan arsitektur state management yang scalable
-- Memisahkan Business Logic dan UI
-
-Dengan pendekatan ini, aplikasi menjadi lebih **maintainable**, **efisien**, dan **siap dikembangkan lebih lanjut**.

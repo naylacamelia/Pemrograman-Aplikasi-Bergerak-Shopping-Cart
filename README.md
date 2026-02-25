@@ -47,6 +47,9 @@ Halaman Cart menampilkan seluruh produk yang telah ditambahkan ke keranjang.
 Jika cart kosong, maka akan muncul pesan:  
 **"Your Cart is Empty."**
 
+<img width="608" height="949" alt="image" src="https://github.com/user-attachments/assets/64b7f7c7-dbee-4084-adc6-2671bf63dd37" />
+
+
 ---
 
 ### 👥 6. Search Product 
@@ -84,5 +87,8 @@ Tersedia halaman Checkout untuk menyelesaikan proses pembelian.
 - Total harga
 - Form input data pengguna (nama)
 
-Halaman ini mensimulasikan proses akhir transaksi sebelum pesanan dikonfirmasi.
+Halaman ini mensimulasikan proses akhir transaksi sebelum pesanan dikonfirmasi. Berikut adalah tampilan ketika pesanan berhasil dilakukan:
+
+<img width="607" height="946" alt="image" src="https://github.com/user-attachments/assets/368378aa-3d89-485b-bbf9-33095e19c3a9" />
+
 
